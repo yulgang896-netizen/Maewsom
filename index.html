@@ -1,0 +1,63 @@
+<!doctype html><html lang="th"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>ซื้อขายมือถือและเกม</title><meta name="theme-color" content="#181818">
+<link rel="manifest" href="manifest.json"><link rel="apple-touch-icon" href="icon-192.png">
+<link href="https://fonts.googleapis.com/css2?family=Mitr:wght@400;500;600&family=Noto+Sans+Thai:wght@500;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0}body{background:#141210;color:#fff8ee;font:400 15px/1.5 Mitr,sans-serif;padding:env(safe-area-inset-top) 0 env(safe-area-inset-bottom)}
+main{max-width:640px;margin:auto;padding:14px}[hidden]{display:none!important}
+.banner{width:100%;border-radius:18px;border:3px solid #ff9416;display:block}
+h1,h2{font-weight:600;margin:14px 0 10px}h1{font-size:22px;text-align:center}h2{font-size:19px}
+input,select,textarea,button{font:inherit;width:100%;padding:11px;border-radius:12px;border:2px solid #3a332c;background:#211d19;color:inherit;margin-top:6px}
+button{background:#ff9416;border-color:#ff9416;color:#141210;font-weight:600;cursor:pointer}button.alt{background:#211d19;color:#fff8ee;border-color:#3a332c}
+:focus-visible{outline:3px solid #ffd21f}
+.pick{display:block;text-align:left;font-size:21px;padding:26px 20px;margin-top:14px;box-shadow:5px 5px 0 #000}.pick.y{background:#ffd21f;border-color:#ffd21f}
+.row{display:flex;gap:8px}.sum{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:8px 0}
+.sum div{border-bottom:4px solid #ff9416;padding:4px 0;font-size:12px}.sum b{display:block;font-size:18px}
+.item{background:#211d19;border-radius:14px;padding:12px;margin-top:10px;border-left:6px solid #ff9416;overflow-wrap:anywhere}.item.sold{border-color:#6b625a}
+.item small{display:block;color:#c9bcae;white-space:pre-line}.item img{width:72px;height:72px;object-fit:cover;border-radius:10px;float:right;margin-left:8px}
+.item button{padding:6px;font-size:13px}
+dialog{width:min(94vw,520px);max-height:90vh;margin:auto;background:#191613;color:inherit;border:2px solid #ff9416;border-radius:18px;padding:16px}dialog::backdrop{background:#000b}
+label{display:block;margin-top:8px;font-size:13px}
+
+body{background:#f5f5f2;color:#191919}
+input,select,textarea{background:#fff;border:2px solid #ddd9d2}
+button{background:#f29f0f;border-color:#f29f0f;color:#191919}button.alt{background:#ebe8e3;border-color:#ebe8e3;color:#333}
+button.del{background:#ffe0e0;border-color:#ffe0e0;color:#a11d1d}
+.head{background:#181818;color:#fff;margin:-14px -14px 14px;padding-bottom:14px}.head img{width:100%;display:block;border-radius:0 0 20px 20px}
+.head h2,.head p{margin:8px 14px 0;color:#fff}.head p{color:#ccc;font-size:13px}
+.pick{display:flex;align-items:center;border:3px solid;border-radius:20px}
+.sum{grid-template-columns:1fr 1fr}.sum div{background:#fff;border:1px solid #e8e5df;border-radius:18px;padding:12px 16px;color:#777}.sum b{color:#191919;font-size:22px}
+.tabs{display:flex;gap:8px;overflow-x:auto;margin:12px 0}.tabs button{width:auto;white-space:nowrap;margin:0;padding:11px 18px;background:#ebe8e3;border-color:#ebe8e3}.tabs button.on{background:#181818;border-color:#181818;color:#fff}
+#add{width:auto;padding:13px 22px}
+.item{background:#fff;border:1px solid #e8e5df;border-radius:18px;display:flex;gap:12px}.item>img{float:none;width:92px;height:92px;margin:0}.item>div{flex:1;min-width:0}
+.item small{color:#666}.item .tag{display:inline-block;background:#fdf1d2;color:#8a5a00;border-radius:20px;padding:2px 12px;font-size:12px;margin-top:4px}
+.item .row button{width:auto;padding:6px 14px}
+dialog{background:#fff;border-color:#f29f0f}
+.cats{display:grid;grid-template-columns:1fr 1fr;gap:10px;padding:0 14px}
+.cats .pick{height:auto;margin-top:12px;padding:14px 8px;font-size:16px;justify-content:center;text-align:center;background:#2b2b2b;border-color:#444;color:#fff;box-shadow:none}
+.cats .pick.on{background:#f29f0f;border-color:#f29f0f;color:#191919}
+.cats{display:flex;justify-content:space-between;gap:8px;padding:0 12px}
+.cats .pick,.cats .pick.on{display:block;width:auto;height:auto;margin-top:12px;padding:4px 0 8px;font-family:'Noto Sans Thai',sans-serif;text-align:left;background:none;border:0;border-bottom:4px solid transparent;border-radius:0;color:#fff;opacity:.55;box-shadow:none;text-shadow:none}
+.cats .pick.y{text-align:right}.cats .pick.on{opacity:1;border-bottom-color:#f29f0f}
+.cats b{display:block;font-weight:700;font-size:clamp(14px,4.5vw,22px)}.cats small{display:block;font-weight:500;font-size:clamp(10px,3vw,14px);color:#ccc}
+</style></head><body><main>
+<section id="login"><img class="banner" src="banner.jpg" alt="แมวส้ม">
+<h1>ซื้อขายมือถือและเกม</h1><form id="lf">
+<input id="p1" type="password" inputmode="numeric" minlength="4" required autocomplete="off">
+<input id="p2" type="password" inputmode="numeric" placeholder="ยืนยันรหัสอีกครั้ง" autocomplete="off">
+<button id="lb"></button></form>
+<button class="alt" id="inst">ติดตั้งแอพลงเครื่อง</button></section>
+
+<section id="stock" hidden><div class="head"><img src="banner.jpg" alt="แมวส้ม"><div class="cats">
+<button class="pick" data-cat="phone"><b>ซื้อขายมือถือมือสอง</b><small>จัดการสต๊อก • ต้นทุน • กำไร</small></button>
+<button class="pick y" data-cat="game"><b>ซื้อขายไอดีเกม</b><small>ไอดี • ไอเทม • M</small></button></div></div>
+<div class="sum" id="sum"></div><div class="tabs" id="tabs"><button data-t="stock">สต๊อก</button><button data-t="buy">ประวัติซื้อ</button><button data-t="sale">ประวัติขาย</button><button data-t="exp">ค่าใช้จ่าย</button></div>
+<input id="q" type="search" placeholder="ค้นหารุ่น ชื่อ IMEI คนซื้อ คนขาย">
+<select id="st"><option value="">ทุกสถานะ</option><option value="in">อยู่ในสต๊อก</option><option value="sold">ขายแล้ว</option></select>
+<button id="add"></button><h2 id="count"></h2>
+<div id="list"></div><br><div class="row"><button class="alt" id="exp">สำรองข้อมูล</button><button class="alt" id="imp">กู้คืนข้อมูล</button></div>
+<div class="row"><button class="alt" id="chg">เปลี่ยนรหัส</button><button class="alt" id="out">ออกจากระบบ</button></div>
+<input type="file" id="file" accept=".json" hidden></section>
+</main><dialog id="dlg"><form id="f" method="dialog"></form></dialog>
+<script src="app.js"></script></body></html>
